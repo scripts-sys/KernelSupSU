@@ -1,0 +1,290 @@
+[
+  {
+    "name": "AppProfile.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt",
+    "sha": "72a9452ed97f5ce262dc418c6ab8ed1452ecf4e6",
+    "size": 15331,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/72a9452ed97f5ce262dc418c6ab8ed1452ecf4e6",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/72a9452ed97f5ce262dc418c6ab8ed1452ecf4e6",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/AppProfile.kt"
+    }
+  },
+  {
+    "name": "BackupRestore.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt",
+    "sha": "b7643d97d5aebbcca46809f8e6b42dfd7ad6cfe0",
+    "size": 18326,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/b7643d97d5aebbcca46809f8e6b42dfd7ad6cfe0",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/b7643d97d5aebbcca46809f8e6b42dfd7ad6cfe0",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BackupRestore.kt"
+    }
+  },
+  {
+    "name": "BottomBarDestination.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt",
+    "sha": "38c55f167a3cf11de37acd3c406d9317f116103e",
+    "size": 1754,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/38c55f167a3cf11de37acd3c406d9317f116103e",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/38c55f167a3cf11de37acd3c406d9317f116103e",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/BottomBarDestination.kt"
+    }
+  },
+  {
+    "name": "Customization.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt",
+    "sha": "5bf1f4e3e26507901242611e5376e6c3200d269e",
+    "size": 12417,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/5bf1f4e3e26507901242611e5376e6c3200d269e",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/5bf1f4e3e26507901242611e5376e6c3200d269e",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Customization.kt"
+    }
+  },
+  {
+    "name": "Developer.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt",
+    "sha": "2093e42e168c2b8ce401f4002dc57a43c5acca22",
+    "size": 7752,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/2093e42e168c2b8ce401f4002dc57a43c5acca22",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/2093e42e168c2b8ce401f4002dc57a43c5acca22",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Developer.kt"
+    }
+  },
+  {
+    "name": "ExecuteModuleAction.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt",
+    "sha": "088276ff879b3477cafbd6479ab89f96871af2ec",
+    "size": 6855,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/088276ff879b3477cafbd6479ab89f96871af2ec",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/088276ff879b3477cafbd6479ab89f96871af2ec",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ExecuteModuleAction.kt"
+    }
+  },
+  {
+    "name": "Flash.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt",
+    "sha": "a17d07350c819786762ec0db86a20ec0009b8f66",
+    "size": 21754,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/a17d07350c819786762ec0db86a20ec0009b8f66",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/a17d07350c819786762ec0db86a20ec0009b8f66",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Flash.kt"
+    }
+  },
+  {
+    "name": "Home.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt",
+    "sha": "e6c982dfc8be7201f4c3042bbb0f49d3f7ffd0bd",
+    "size": 65814,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e6c982dfc8be7201f4c3042bbb0f49d3f7ffd0bd",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e6c982dfc8be7201f4c3042bbb0f49d3f7ffd0bd",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Home.kt"
+    }
+  },
+  {
+    "name": "Install.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt",
+    "sha": "3e42bdbd3c3515c50a8b79493f34636abecc9418",
+    "size": 18186,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3e42bdbd3c3515c50a8b79493f34636abecc9418",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3e42bdbd3c3515c50a8b79493f34636abecc9418",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Install.kt"
+    }
+  },
+  {
+    "name": "MetaModule.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt",
+    "sha": "ff791ee8d3daf0919ca72dd7b47ec6cf6a6b7dc6",
+    "size": 30803,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/ff791ee8d3daf0919ca72dd7b47ec6cf6a6b7dc6",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/ff791ee8d3daf0919ca72dd7b47ec6cf6a6b7dc6",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/MetaModule.kt"
+    }
+  },
+  {
+    "name": "Module.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt",
+    "sha": "3c8885658c3f1924a6a42b8a43cd9381df37dc6f",
+    "size": 71931,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3c8885658c3f1924a6a42b8a43cd9381df37dc6f",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3c8885658c3f1924a6a42b8a43cd9381df37dc6f",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Module.kt"
+    }
+  },
+  {
+    "name": "ModulePreinit.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt",
+    "sha": "a794f5a931b6ac9ef4b433e6a8f51e356d5a0633",
+    "size": 563,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/a794f5a931b6ac9ef4b433e6a8f51e356d5a0633",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/a794f5a931b6ac9ef4b433e6a8f51e356d5a0633",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModulePreinit.kt"
+    }
+  },
+  {
+    "name": "ModuleRepo.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt",
+    "sha": "fb0fa9c04a42e0cc3603eba2c501ddec6ca771fa",
+    "size": 47105,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/fb0fa9c04a42e0cc3603eba2c501ddec6ca771fa",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/fb0fa9c04a42e0cc3603eba2c501ddec6ca771fa",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/ModuleRepo.kt"
+    }
+  },
+  {
+    "name": "Settings.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt",
+    "sha": "e1a2b801e8c1c8995be04850a01b2bd4ef109dde",
+    "size": 53107,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e1a2b801e8c1c8995be04850a01b2bd4ef109dde",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e1a2b801e8c1c8995be04850a01b2bd4ef109dde",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Settings.kt"
+    }
+  },
+  {
+    "name": "SuLog.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt",
+    "sha": "3da64010f3107801252defd88294009e0cdd2639",
+    "size": 26975,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3da64010f3107801252defd88294009e0cdd2639",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3da64010f3107801252defd88294009e0cdd2639",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuLog.kt"
+    }
+  },
+  {
+    "name": "SuperUser.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt",
+    "sha": "5770534c7fbae65ce5e36e7e5a9b2fd981db9033",
+    "size": 12744,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/5770534c7fbae65ce5e36e7e5a9b2fd981db9033",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/5770534c7fbae65ce5e36e7e5a9b2fd981db9033",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/SuperUser.kt"
+    }
+  },
+  {
+    "name": "Template.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt",
+    "sha": "d219a514b75cd4de48c0dc92db47b999707646e1",
+    "size": 13124,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/d219a514b75cd4de48c0dc92db47b999707646e1",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/d219a514b75cd4de48c0dc92db47b999707646e1",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/Template.kt"
+    }
+  },
+  {
+    "name": "TemplateEditor.kt",
+    "path": "manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt",
+    "sha": "60935fe11cb6ce4e190f8cb6da736f672995c2f2",
+    "size": 13520,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/60935fe11cb6ce4e190f8cb6da736f672995c2f2",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/60935fe11cb6ce4e190f8cb6da736f672995c2f2",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/app/src/main/java/com/rifsxd/ksunext/ui/screen/TemplateEditor.kt"
+    }
+  }
+]

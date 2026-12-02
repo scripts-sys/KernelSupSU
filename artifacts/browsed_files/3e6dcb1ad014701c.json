@@ -1,0 +1,194 @@
+[
+  {
+    "name": ".gitignore",
+    "path": "manager/.gitignore",
+    "sha": "e3fd7f38cce3c982f95920afab354322c6e572d2",
+    "size": 82,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/.gitignore?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/.gitignore",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e3fd7f38cce3c982f95920afab354322c6e572d2",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/.gitignore",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/.gitignore?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e3fd7f38cce3c982f95920afab354322c6e572d2",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/.gitignore"
+    }
+  },
+  {
+    "name": "app",
+    "path": "manager/app",
+    "sha": "cfdf5bc1411a1bda98c525af652eecb58f722be3",
+    "size": 0,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/app",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/cfdf5bc1411a1bda98c525af652eecb58f722be3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/app?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/cfdf5bc1411a1bda98c525af652eecb58f722be3",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/app"
+    }
+  },
+  {
+    "name": "build.gradle.kts",
+    "path": "manager/build.gradle.kts",
+    "sha": "6fa6a0f6065a42cdab911910869b8132de9dc819",
+    "size": 2799,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/build.gradle.kts?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/build.gradle.kts",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/6fa6a0f6065a42cdab911910869b8132de9dc819",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/build.gradle.kts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/build.gradle.kts?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/6fa6a0f6065a42cdab911910869b8132de9dc819",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/build.gradle.kts"
+    }
+  },
+  {
+    "name": "gradle.properties",
+    "path": "manager/gradle.properties",
+    "sha": "457283bec21c5eeb4184de8ef51b1a971d7be766",
+    "size": 238,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradle.properties?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradle.properties",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/457283bec21c5eeb4184de8ef51b1a971d7be766",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/gradle.properties",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradle.properties?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/457283bec21c5eeb4184de8ef51b1a971d7be766",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradle.properties"
+    }
+  },
+  {
+    "name": "gradle",
+    "path": "manager/gradle",
+    "sha": "b9595876d5929d609faab9572aedb4541ecc8caf",
+    "size": 0,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradle?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/gradle",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/b9595876d5929d609faab9572aedb4541ecc8caf",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradle?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/b9595876d5929d609faab9572aedb4541ecc8caf",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/gradle"
+    }
+  },
+  {
+    "name": "gradlew",
+    "path": "manager/gradlew",
+    "sha": "1b05573b153964a23a8153c57c50c64cfcb497e4",
+    "size": 8617,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradlew?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradlew",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/1b05573b153964a23a8153c57c50c64cfcb497e4",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/gradlew",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradlew?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/1b05573b153964a23a8153c57c50c64cfcb497e4",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradlew"
+    }
+  },
+  {
+    "name": "gradlew.bat",
+    "path": "manager/gradlew.bat",
+    "sha": "53e45d3112699335e5ae76655b9e8c94a914c4f5",
+    "size": 2802,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradlew.bat?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradlew.bat",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/53e45d3112699335e5ae76655b9e8c94a914c4f5",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/gradlew.bat",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/gradlew.bat?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/53e45d3112699335e5ae76655b9e8c94a914c4f5",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/gradlew.bat"
+    }
+  },
+  {
+    "name": "scripts",
+    "path": "manager/scripts",
+    "sha": "8a15caf75e86c7834a897c70a6a28210878f37cd",
+    "size": 0,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/scripts?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/scripts",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/8a15caf75e86c7834a897c70a6a28210878f37cd",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/scripts?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/trees/8a15caf75e86c7834a897c70a6a28210878f37cd",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev/manager/scripts"
+    }
+  },
+  {
+    "name": "settings.gradle.kts",
+    "path": "manager/settings.gradle.kts",
+    "sha": "e8f86c859b33ce1cc163c8bd77c0e75ad00230b4",
+    "size": 363,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/settings.gradle.kts?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/settings.gradle.kts",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e8f86c859b33ce1cc163c8bd77c0e75ad00230b4",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/settings.gradle.kts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/settings.gradle.kts?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/e8f86c859b33ce1cc163c8bd77c0e75ad00230b4",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/settings.gradle.kts"
+    }
+  },
+  {
+    "name": "setup.sh",
+    "path": "manager/setup.sh",
+    "sha": "3ebbf4edb4b9c9600c24d7270c4e1327e9375a5e",
+    "size": 910,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/setup.sh?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/setup.sh",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3ebbf4edb4b9c9600c24d7270c4e1327e9375a5e",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/setup.sh",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/setup.sh?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/3ebbf4edb4b9c9600c24d7270c4e1327e9375a5e",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/setup.sh"
+    }
+  },
+  {
+    "name": "sign.example.properties",
+    "path": "manager/sign.example.properties",
+    "sha": "bc70a60cae898687804e36fb0e1f11d46ca39eba",
+    "size": 59,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/sign.example.properties?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/sign.example.properties",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/bc70a60cae898687804e36fb0e1f11d46ca39eba",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/sign.example.properties",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/sign.example.properties?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/bc70a60cae898687804e36fb0e1f11d46ca39eba",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/sign.example.properties"
+    }
+  },
+  {
+    "name": "spoof",
+    "path": "manager/spoof",
+    "sha": "958af2bbc0b472be8a96bae5319fab58de88ac5c",
+    "size": 1608,
+    "url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/spoof?ref=dev",
+    "html_url": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/spoof",
+    "git_url": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/958af2bbc0b472be8a96bae5319fab58de88ac5c",
+    "download_url": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/manager/spoof",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/contents/manager/spoof?ref=dev",
+      "git": "https://api.github.com/repos/KernelSU-Next/KernelSU-Next/git/blobs/958af2bbc0b472be8a96bae5319fab58de88ac5c",
+      "html": "https://github.com/KernelSU-Next/KernelSU-Next/blob/dev/manager/spoof"
+    }
+  }
+]
